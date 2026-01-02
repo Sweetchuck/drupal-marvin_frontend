@@ -177,7 +177,7 @@ trait FrontendCommandTrait {
       });
 
     $taskDefs['Invoke-FrontendBuild.marvin_frontend_product'] = [
-      'weight' => 50,
+      'weight' => 45,
       'description' => 'Runs "lint" command.',
       'task' => $taskInvokeLint,
     ];
